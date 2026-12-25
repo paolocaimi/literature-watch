@@ -4,9 +4,9 @@
  "period": "18–25 December 2026, and since 25 November for leading journals",
  "lead": {
   "title": "FDA grants accelerated approval to anito-cel in myeloma",
-  "text": "Anitocabtagene autoleucel (Zenddmya) was approved on 22 December for relapsed or refractory multiple myeloma after at least three prior lines, including a proteasome inhibitor, an immunomodulatory drug and an anti-CD38 antibody. The basis was the single-arm phase 2 iMMagine-1 trial, with a response rate of 96% in 117 evaluable patients. It is the third BCMA-directed CAR T product for myeloma. Continued approval may depend on a confirmatory trial; the phase 3 iMMagine-3 trial is testing it after one to three prior lines.",
-  "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
-  "source": "Company announcement, Gilead",
+  "text": "Anitocabtagene autoleucel (Zenddmya) was approved on 21 December for relapsed or refractory multiple myeloma after at least three prior lines, including a proteasome inhibitor, an immunomodulatory drug and an anti-CD38 antibody. The basis was the single-arm phase 2 iMMagine-1 trial, with a response rate of 95% (95% CI 88.8–98.0) in the FDA’s analysis. The published paper reports 96% in 117 patients. It is the third BCMA-directed CAR T product for myeloma. Continued approval may depend on a confirmatory trial; the phase 3 iMMagine-3 trial is testing it after one to three prior lines.",
+  "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+  "source": "FDA announcement",
   "url2": "https://doi.org/10.1056/NEJMoa2610130",
   "source2": "iMMagine-1 results, N Engl J Med"
  },
@@ -371,7 +371,7 @@
    "Phase 1/2, 66 patients, City of Hope, not yet recruiting"
   ]
  ],
- "note": "Leading journals checked since 25 November. First: NEJM, Lancet, Lancet Oncology, Lancet Haematology, JCO and Blood. Then: Science, Nature, Nature Medicine, Science Translational Medicine and Nature Communications, followed by the main haematology and oncology journals. JCO had only letters on the POLARGO trial, and Lancet Oncology had nothing on these topics.",
+ "note": "Leading journals checked since 25 November. First: NEJM, Lancet, Lancet Oncology, Lancet Haematology, JCO and Blood. Then: Science, Nature, Nature Medicine, Science Translational Medicine and Nature Communications, followed by the main haematology and oncology journals. JCO had only letters on the POLARGO trial, and Lancet Oncology had nothing on these topics. Corrected on 25 December 2026: the anito-cel approval date is 21 December, not 22 December as first stated, and two regulatory decisions were added.",
  "journals": [
   [
    "Case series, 3 patients",
@@ -533,6 +533,18 @@
    "Nat Commun",
    "10.1038/s41467-026-79260-8",
    "Fernández-Nevado et al."
+  ]
+ ],
+ "news": [
+  [
+   "FDA, 3 December: accelerated approval of tirabrutinib (Velexbru) for primary CNS lymphoma after at least one prior line including high-dose methotrexate. In 47 patients in the single-arm PROSPECT trial, the response rate was 68% (95% CI 53–81) and response duration was 9.3 months (95% CI 4.6–14.6).",
+   "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma",
+   "FDA announcement"
+  ],
+  [
+   "EMA, 10 December: positive opinion recommending conditional authorisation of the BCL2 inhibitor sonrotoclax (Beqalzi) for relapsed or refractory mantle cell lymphoma after anti-CD20 therapy and a BTK inhibitor. The European Commission decision is pending.",
+   "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+   "EMA opinion"
   ]
  ]
 }

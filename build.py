@@ -29,11 +29,12 @@ def edition(d,first):
     second=f' · <a href="{e(L["url2"])}">{e(L["source2"])}</a>' if L.get('url2') else ''
     for name in dict.fromkeys(i['group'] for i in d['items']):
         g+=f'<h2>{e(name)}</h2><div class="grid">'+''.join(item(i) for i in d['items'] if i['group']==name)+'</div>'
+    news='<h3>Other regulatory decisions</h3>'+''.join(f'<p>{e(n[0])} <a href="{e(n[1])}">{e(n[2])}</a></p>' for n in d['news']) if d.get('news') else ''
     li=lambda v:''.join(f'<li><a href="{doi(x[3])}">{e(x[1])}</a><span>{e(x[4])+', ' if len(x)>4 and x[4] else ''}<i>{e(x[2])}</i>. {e(x[0])}</span></li>' for x in v)
     also=li(d['also']);jr=f'<div><h2>More from the leading journals</h2><ul>{li(d["journals"])}</ul></div>' if d.get('journals') else ''
     tr=''.join(f'<li><a href="https://clinicaltrials.gov/study/{e(x[0])}">{e(x[1])}</a><span>{e(x[0])}. {e(x[2])}</span></li>' for x in d['trials'])
     return f'''<section class="edition" id="e-{e(d['date'])}"{'' if first else ' hidden'}>
-<div class="lead"><div class="in"><p>Edition of {e(d['label'])}, covering {e(d['period'])}</p><h2>{e(L['title'])}</h2><p>{e(L['text'])}</p><p><a href="{e(L['url'])}">{e(L['source'])}</a>{second}</p></div></div>
+<div class="lead"><div class="in"><p>Edition of {e(d['label'])}, covering {e(d['period'])}</p><h2>{e(L['title'])}</h2><p>{e(L['text'])}</p><p><a href="{e(L['url'])}">{e(L['source'])}</a>{second}</p>{news}</div></div>
 <div class="in">{g}<div class="two">{jr}<div><h2>Also seen this week</h2><ul>{also}</ul></div></div><div><div><h2>Newly registered trials</h2><ul>{tr}</ul><p class="note">{e(d['note'])}</p></div></div></div></section>'''
 opts=''.join(f'<option value="e-{e(d["date"])}">{e(d["label"])}</option>' for d in eds)
 page=f'''<!DOCTYPE html>
@@ -56,7 +57,7 @@ a{{color:var(--vio);text-underline-offset:3px}}a:focus-visible,select:focus-visi
 header .in{{padding-block:26px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:end;justify-content:space-between}}
 header p{{margin:8px 0 0;color:var(--soft);max-width:60ch}}
 label{{font-size:15px;color:var(--soft)}}select{{display:block;font:16px "Source Sans 3",system-ui,sans-serif;min-height:44px;padding:0 12px;margin-top:4px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}}
-.lead{{background:var(--field)}}.lead .in{{padding-block:28px}}.lead h2{{margin:6px 0 10px;font-size:clamp(25px,3.4vw,34px)}}.lead p{{margin:0 0 10px;max-width:75ch}}
+.lead{{background:var(--field)}}.lead .in{{padding-block:28px}}.lead h2{{margin:6px 0 10px;font-size:clamp(25px,3.4vw,34px)}}.lead p{{margin:0 0 10px;max-width:75ch}}.lead h3{{margin:20px 0 6px}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));column-gap:48px}}
 article{{border-top:1px solid var(--line);padding:20px 0 24px}}article p{{margin:8px 0}}
 .meta{{font-size:15px;color:var(--soft)}}.meta b{{color:var(--vio);margin-right:8px}}.meta b.pre{{color:var(--pink)}}
